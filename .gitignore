@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Local app workspace
+ingest/
+md/
+csv/
+pdf/
+failed/
+log/
+state/
+
+# Local tools and binaries
+tools/
+
+# OS / editor
+.DS_Store
+Thumbs.db
